@@ -1,0 +1,109 @@
+.main-container {
+  border: 1px solid yellow;;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--light);
+}
+
+section {
+  border: 1px solid red;
+}
+
+.section-container {
+  border: 1px dotted magenta;
+    padding: 20px;
+}
+
+.hero {
+  overflow-x: hidden;
+  position: relative;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 90px auto 90px;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-template-areas:
+                    '. photo1 photo1'
+                    '. photo2 .'
+                    'photo3 photo3 .'
+                    ;
+  grid-gap: 20px 0px;
+
+  .title {
+    font-family: "Monoton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--accent2);
+    font-size: 90px;
+    line-height: 1;
+    position: absolute;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    letter-spacing: -60px;
+    display: block;
+
+    &.left {
+      top: 0;
+      left: 0;
+    }
+
+    &.right {
+      bottom: 50px;
+      right: 0;
+    }
+  }
+}
+
+.main-photo-wrapper {
+  display: flex;
+  /* border: 1px dotted orange; */
+
+  &.photo1 {
+    grid-area: photo1;
+    justify-content: flex-end;
+    align-items: flex-start;
+
+    img {
+      width: 200px;
+    }
+  }
+
+  &.photo2 {
+    grid-area: photo2;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &.photo3 {
+    grid-area: photo3;
+    align-items: flex-end;
+  }
+}
+
+.main-img {
+  height: 100%;
+  width: 200px;
+  max-width: 200px;
+  background-position: center;
+  background-size: cover;
+
+
+  &.img1{
+    background-image: url("../images/plywood.jpg");
+      border-radius: 0 20px 0 0;
+  }
+    &.img2{
+        width: 150px;
+    background-image: url("../images/vase.jpg");
+      border-radius: 0 0 20px 0;
+  }
+    &.img3{
+    background-image: url("../images/chair.webp");
+      border-radius: 20px 0 0 0;
+  }
+}
+
+.principles {
+background-color: var(--medium2);
+border-radius: 50px 50px 0 0;
+}
