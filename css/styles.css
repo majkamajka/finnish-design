@@ -1,18 +1,21 @@
+body {
+  background-color: var(--light);
+}
+
 .main-container {
-  border: 1px solid yellow;;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  background: var(--light);
+  margin: 0 auto;
+  max-width: 600px;
 }
 
 section {
   border: 1px solid red;
+  width: 100%;
 }
 
 .section-container {
   border: 1px dotted magenta;
-    padding: 20px;
+  padding: 20px;
 }
 
 .hero {
@@ -56,6 +59,7 @@ section {
 
 .main-photo-wrapper {
   display: flex;
+  /* padding: 10px; */
   /* border: 1px dotted orange; */
 
   &.photo1 {
@@ -103,7 +107,75 @@ section {
   }
 }
 
-.principles {
-background-color: var(--medium2);
-border-radius: 50px 50px 0 0;
+
+
+/* ------------------ section 2 */
+
+.philosophy {
+  background-color: var(--medium1);
+  border-radius: 50px 50px 0 0;
+
+  h2 {
+    color: var(--dark)
+  }
+}
+
+.rules {
+    padding: 20px 0 0;
+    /* border: 1px dotted green; */
+    display: grid;
+    grid-template-columns: 90px auto 90px;
+  grid-template-areas:
+                    '. rule1 rule1'
+                    'rule2 rule2 .'
+                    '. rule3 rule3'
+                    '. rule4 rule4'
+                    ;
+  grid-gap: 28px 0px;
+
+  li {
+    list-style-type: none;
+
+    /* border: 1px dotted magenta; */
+
+    h3 {
+      margin-left: -24px;
+      border-right: 2px solid red;
+      display: inline-block;
+      padding-right: 6px;
+      position: relative;
+      padding-bottom: 4px;
+
+      &::after {
+        position: absolute;
+        content: "";
+        right: -10px;
+        bottom: 4px;;
+        height: 2px;
+        width: 60px;
+        background-color: blue;
+      }
+
+    }
+
+    p {
+      text-align: justify;
+    }
+
+    &.rule1 {
+      grid-area: rule1;
+    }
+
+    &.rule2 {
+      grid-area: rule2;
+    }
+
+    &.rule3 {
+      grid-area: rule3;
+    }
+
+    &.rule4 {
+      grid-area: rule4;
+    }
+  }
 }
