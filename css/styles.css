@@ -26,11 +26,12 @@ section {
   grid-template-columns: 90px auto 90px;
   grid-template-rows: 1fr 1fr 1fr;
   grid-template-areas:
-                    '. photo1 photo1'
-                    '. photo2 .'
-                    'photo3 photo3 .'
-                    ;
+  '. photo1 photo1'
+  '. photo2 .'
+  'photo3 photo3 .'
+  ;
   grid-gap: 20px 0px;
+  display: none;
 
   .title {
     font-family: "Monoton", sans-serif;
@@ -93,16 +94,16 @@ section {
 
 
   &.img1{
-    background-image: url("../images/plywood.jpg");
+    background-image: url("../images/plywood-copyright.jpg");
       border-radius: 0 20px 0 0;
   }
     &.img2{
         width: 150px;
-    background-image: url("../images/vase.jpg");
+    background-image: url("../images/vase-copyright.jpg");
       border-radius: 0 0 20px 0;
   }
     &.img3{
-    background-image: url("../images/chair.webp");
+    background-image: url("../images/chair-copyright.webp");
       border-radius: 20px 0 0 0;
   }
 }
@@ -114,6 +115,7 @@ section {
 .philosophy {
   background-color: var(--medium1);
   border-radius: 50px 50px 0 0;
+  display: none;
 
   h2 {
     color: var(--dark)
@@ -125,7 +127,7 @@ section {
     /* border: 1px dotted green; */
     display: grid;
     grid-template-columns: 90px auto 90px;
-  grid-template-areas:
+    grid-template-areas:
                     '. rule1 rule1'
                     'rule2 rule2 .'
                     '. rule3 rule3'
@@ -135,12 +137,11 @@ section {
 
   li {
     list-style-type: none;
-
-    /* border: 1px dotted magenta; */
+    background-color: rgba(249, 246, 239, 0.7);
 
     h3 {
       margin-left: -24px;
-      border-right: 2px solid red;
+      border-right: 2px solid var(--accent1);
       display: inline-block;
       padding-right: 6px;
       position: relative;
@@ -153,7 +154,7 @@ section {
         bottom: 4px;;
         height: 2px;
         width: 60px;
-        background-color: blue;
+        background-color: var(--accent2);
       }
 
     }
@@ -178,4 +179,101 @@ section {
       grid-area: rule4;
     }
   }
+}
+
+
+/* ------------------ section 3 */
+
+.iconic {
+  background-color: var(--dark);
+
+  h2 {
+    color: var(--medium2);
+  }
+}
+
+.carousel {
+	display: flex;
+	gap: 20px;
+	overflow-x: auto;
+  scroll-marker-group: after; /* dots appear after the track */
+	scroll-snap-type: x mandatory;
+  anchor-name: --carousel;
+	
+	padding: 0 20px 10px;
+    margin: 0 -20px;
+  
+  &::-webkit-scrollbar {
+    display: none;
+}
+
+  &::scroll-marker-group {
+    display: flex;
+    gap: 10px;
+    position: fixed;
+    position-anchor: --carousel;
+    justify-self: anchor-center;
+    padding-top: 10px;
+  }
+
+}
+
+.card {
+	flex: 0 0 calc(100% - 40px);
+	scroll-snap-align: center;
+	scroll-snap-stop: always;
+  animation: card-in 600ms ease-out backwards;
+	animation-delay: calc(sibling-index() * 80ms);
+  background-color: var(--light);
+  padding: 16px;
+  box-shadow: 4px 4px 6px var(--darker);
+  border-top: 2px solid var(--lighter);
+  border-left: 2px solid var(--lighter);
+  border-radius: 2px;
+  
+    img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      margin-bottom: 20px;
+  }
+
+  .name {
+    font-weight: bold;
+  }
+
+  .designer {
+    margin-bottom: 12px;
+  }
+
+
+
+
+  &::scroll-marker {
+    content: '';
+    width: 10px;
+    height: 10px;
+    background-color: var(--medium1);
+    margin: 0 4px;
+    display: inline-block;
+    border-radius: 50%;
+    opacity: 30%;
+  }
+}
+/* had to extract from nested rule to make it work */
+.card::scroll-marker:target-current {
+      opacity: 1;
+}
+
+
+
+@keyframes card-in {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
 }

@@ -1,8 +1,10 @@
 :root {
   --light: #F9F6EF;
+  --lighter: #fefdfb;
   --medium1: #BEA48C;
   --medium2: #A2683A;
   --dark: #3B1E14;
+  --darker:#1e0f0a;
   --accent1: #9F0A0C;
   --accent2: #04239D;
 }
