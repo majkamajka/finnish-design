@@ -193,19 +193,18 @@ section {
 }
 
 .carousel {
-	display: flex;
-	gap: 20px;
-	overflow-x: auto;
-  scroll-marker-group: after; /* dots appear after the track */
-	scroll-snap-type: x mandatory;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-marker-group: after;
+  scroll-snap-type: x mandatory;
   anchor-name: --carousel;
-	
-	padding: 0 20px 10px;
-    margin: 0 -20px;
+  padding: 0 20px 10px;
+  margin: 0 -20px;
   
   &::-webkit-scrollbar {
     display: none;
-}
+  }
 
   &::scroll-marker-group {
     display: flex;
@@ -215,15 +214,14 @@ section {
     justify-self: anchor-center;
     padding-top: 10px;
   }
-
 }
 
 .card {
-	flex: 0 0 calc(100% - 40px);
-	scroll-snap-align: center;
-	scroll-snap-stop: always;
+  flex: 0 0 calc(100% - 40px);
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
   animation: card-in 600ms ease-out backwards;
-	animation-delay: calc(sibling-index() * 80ms);
+  animation-delay: calc(sibling-index() * 80ms);
   background-color: var(--light);
   padding: 16px;
   box-shadow: 4px 4px 6px var(--darker);
@@ -231,11 +229,11 @@ section {
   border-left: 2px solid var(--lighter);
   border-radius: 2px;
   
-    img {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-      margin-bottom: 20px;
+  img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 20px;
   }
 
   .name {
@@ -245,9 +243,6 @@ section {
   .designer {
     margin-bottom: 12px;
   }
-
-
-
 
   &::scroll-marker {
     content: '';
@@ -260,20 +255,20 @@ section {
     opacity: 30%;
   }
 }
+
 /* had to extract from nested rule to make it work */
 .card::scroll-marker:target-current {
-      opacity: 1;
+  opacity: 1;
 }
 
-
-
 @keyframes card-in {
-	from {
-		opacity: 0;
-		transform: translateY(20px);
-	}
-	to {
-		opacity: 1;
-		transform: translateY(0);
-	}
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
