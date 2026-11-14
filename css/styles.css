@@ -272,3 +272,71 @@ section {
     transform: translateY(0);
   }
 }
+
+
+.patterns {
+  padding-top: 0;
+
+  .pyramid {
+    height: 60px;
+    border: 1px solid green;
+    display: flex;
+    justify-content: center;
+
+    >div{
+      background-color: var(--dark);
+    }
+
+    :nth-child(1) {
+      width: 70px;
+      height: 30px;
+    }
+    :nth-child(2) {
+      width: 60px;
+      height: 60px;
+    }
+    :nth-child(3) {
+      width: 70px;
+      height: 30px
+    }
+  }
+
+  .patterns-wrapper {
+    border: 1px dotted pink;
+    display: grid;
+    /* grid-template-columns: repeat(6, 1fr); */
+    /* grid-template-rows: repeat(6, 1fr); */
+    grid-template-areas:
+    'pat1 pat1 pat1 pat1 . .'
+    '. pat2 pat2 pat2 pat2 .'
+    '. . pat3 pat3 pat3 pat3'
+    '. pat4 pat4 pat4 pat4 .'
+    'pat5 pat5 pat5 pat5 . .'
+    '. pat6 pat6 pat6 pat6 .'
+    ;
+
+    >div {
+      border: 1px solid red;
+    }
+
+    :nth-child(1) {
+      grid-area: pat1;
+    }
+    :nth-child(2) {
+      grid-area: pat2;
+    }
+    :nth-child(3) {
+      grid-area: pat3;
+    }
+    :nth-child(4) {
+      grid-area: pat4;
+    }
+    :nth-child(5) {
+      grid-area: pat5;
+    }
+    :nth-child(6) {
+      grid-area: pat6;
+    }
+  }
+
+}
