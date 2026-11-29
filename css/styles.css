@@ -10,44 +10,113 @@ body {
 }
 
 nav {
-  position: fixed;
-  border: 1px dotted magenta;
   display: flex;
+  height: 36px;
+  height: var(--navHeight);
+  justify-content: flex-start;
+  left: 0;
+  position: fixed;
+  transition: backdrop-filter 0.3s;
   width: 100%;
-  z-index: 1;
- justify-content: flex-end;
- padding: 2px 8px;
+  z-index: 2;
 
-  #hamburger {
+  &.opened {
+      backdrop-filter: blur(10px);
+      height: 236px;
+
+    }
+
+  #menu-btn-wrapper {
+    align-self: flex-start;
+    display: flex;
+    height: auto;
+    justify-content: center;
+    width: 100%;
+  }
+
+  #menu-btn {
     background-color: transparent;
     border: none;
     cursor: pointer;
+    display: grid;
+    height: 36px;
     padding: 0;
-    color: red;
+    place-content: center;
+
+    span {
+      background-color: var(--accent2);
+      display: block;
+      height: 1px;
+      transform-origin: center left;
+      transition: transform 0.3s;
+      width: 36px;
+
+      &:nth-child(1) {
+        margin-bottom: 6px;
+        transform: rotate(0)
+      }
+
+      &:nth-child(2) {
+        transform: rotate(0)
+      }
+    }
   }
 
-  #nav-list {
-    background-color: pink;
-    display: none;
+  #menu-btn {
+    &.opened {
+      span {
+        &:nth-child(1) {
+          transform: rotate(11deg)
+        }
 
-    &.visible{
-      display: block;
+        &:nth-child(2) {
+          transform: rotate(-11deg)
+        }
+      }
+    }
+  }
+
+
+  #nav-list {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    height: 200px;
+    justify-content: space-between;
+    list-style-type: none;
+    padding: 0;
+    padding: 16px 0;
+    position: absolute;
+    top: -200px;
+    transition: top 0.3s;
+    width: 100%;
+
+    &.visible {
+      top: var(--navHeight);
+    }
+
+    li {
+      a {
+        color: var(--darker);
+        font-size: 24px;
+        text-decoration: none;
+      }
     }
   }
 }
 
 section {
-  /* border: 1px solid red; */
   width: 100%;
 }
 
 .section-container {
-  /* border: 1px dotted magenta; */
-  padding: 20px;
+  padding: 40px 20px 60px;
 }
 
 .hero {
   overflow-x: hidden;
+  padding: 36px 20px 20px;
   position: relative;
   height: 100vh;
   display: grid;
