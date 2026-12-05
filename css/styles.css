@@ -327,8 +327,24 @@ section {
                     ;
   grid-gap: 36px 0px;
 
+  @media screen and (min-width: 1024px) {
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 80px;
+    grid-template-areas:
+                    'rule1 rule1 . .'
+                    'rule1 rule1 rule2 rule2'
+                    'rule3 rule3 rule2 rule2'
+                    'rule3 rule3 rule4 rule4'
+                    '.     .     rule4 rule4'
+                    ;
+  }
+
   li {
     background-color: rgba(249, 246, 239, 0.7);
+
+    @media screen and (min-width: 1024px) {
+      padding: 24px;
+    }
 
     h3 {
       margin-left: -24px;
