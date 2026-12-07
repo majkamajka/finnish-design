@@ -113,10 +113,6 @@ section {
   h2 {
     margin-bottom: 36px;
   }
-
-  @media screen and (min-width: 1024px) {
-    width: 80%;
-  }
 }
 
 .section-container {
@@ -134,6 +130,7 @@ section {
 
   @media screen and (min-width: 1024px) {
     max-width: none;
+    width: 80%;
   }
 }
 
@@ -166,6 +163,7 @@ section {
   }
 
   @media screen and (min-width: 1024px) {
+    width: 80%;
     min-width: auto;
     max-width: none;
     grid-gap: 50px;
@@ -251,7 +249,6 @@ section {
     }
   }
 
-
   .title {
     font-family: "Monoton", sans-serif;
     font-weight: 400;
@@ -307,9 +304,12 @@ section {
 
 /* ------------------ section 2 */
 
-.philosophy {
+#philosophy {
   background-color: var(--medium1);
   border-radius: 50px 50px 0 0;
+}
+
+.philosophy {
   color: var(--darker);
 
   h2 {
@@ -390,12 +390,15 @@ section {
 
 }
 
-
-
 /* ------------------ section 3 */
 
-.iconic {
+
+#iconic {
   background-color: var(--dark);
+}
+
+.iconic {
+  position: relative;
 
   h2 {
     color: var(--medium2);
@@ -412,6 +415,7 @@ section {
   padding: 0 20px 10px;
   margin: 0 -20px;
   color: var(--darker);
+  position: relative;
 
   @media (min-width: 450px) {
     margin: 0 -40px;
@@ -438,6 +442,52 @@ section {
   }
 }
 
+.carousel-controls {
+  position: absolute;
+  width: 100%;
+  z-index: 1;
+  margin-left: -20px;
+  left: 0;
+  right: 0;
+
+  button {
+    position: absolute;
+    top: 190px;
+    padding: 4px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+
+    @media screen and (min-width: 1024px) {
+      top: 290px;
+      padding: 8px;
+      transform: scale(140%)
+    }
+  }
+
+  .prev {
+    left: 16px;
+
+    @media screen and (min-width: 1024px) {
+      left: -30px;
+    }
+  }
+
+  .next {
+    right: -20px;
+
+    @media screen and (min-width: 1024px) {
+      right: -70px;
+    }
+
+    img {
+      transform: rotate(180deg);
+    }
+  }
+
+
+}
+
 .card {
   flex: 0 0 calc(100% - 40px);
   background-color: var(--light);
@@ -446,6 +496,10 @@ section {
   border-top: 2px solid var(--lighter);
   border-left: 2px solid var(--lighter);
   border-radius: 2px;
+
+  @media screen and (min-width: 1024px) {
+    flex: 0 0 calc(50% - 40px);
+  }
 
   img {
     width: 100%;
