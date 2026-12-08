@@ -29,7 +29,7 @@ body {
   }
 
   @media screen and (min-width: 1024px) {
-    max-width: none;
+    max-width: 1200px;
     width: 80%;
   }
 }
@@ -39,6 +39,7 @@ body {
   font-size: 48px;
   font-weight: 500;
   color: var(--dark);
+  margin-bottom: 30px;
   
   @media screen and (min-width: 1024px) {
     font-size: 68px;
@@ -63,6 +64,44 @@ body {
     }
   }
 
+}
+
+.card {
+  padding: 20px;
+  box-shadow: 4px 4px 6px var(--dark);
+  border-top: 2px solid var(--lighter);
+  border-left: 2px solid var(--lighter);
+  border-radius: 2px;
+  color: var(--dark);
+  margin-bottom: 40px;
+
+  @media screen and (min-width: 1024px) {
+    display: flex;
+    min-height: 500px;
+    padding: 30px;
+    margin-bottom: 60px;
+  }
+
+  img {
+    max-height: 400px;
+    width: 100%;
+    object-fit: cover;
+    flex-shrink: 0;
+    margin-bottom: 30px;
+
+    @media screen and (min-width: 1024px) {
+      max-height: none;
+      height: auto;
+      width: 300px;
+      margin-bottom: 0;
+    }
+  }
+
+  .bio {
+    @media screen and (min-width: 1024px) {
+      margin-left: 40px;
+    }
+  }
 }
 
 #nav {
