@@ -13,14 +13,21 @@
   
   <div class="main-container">
 
-    <nav id="nav">
+    <nav id="nav" aria-label="Main navigation">
       <div id="menu-btn-wrapper">
-        <button id="menu-btn" type="button">
+        <button
+          id="menu-btn"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="nav-list"
+          aria-expanded="false"
+        >
           <span class="line1"></span>
           <span class="line2"></span>
         </button>
       </div>
       <ul id="nav-list">
+        <li><a href="index.html">Main</a></li>
         <li><a href="history.html">History</a></li>
         <li><a href="architecture.html">Architecture</a></li>
         <li><a href="people.html">People</a></li>
@@ -160,7 +167,7 @@
 
     <footer>
       <div class="section-container footer">
-        <div class="sitemap">
+        <nav class="sitemap" aria-label="sitemap">
           <ul>
             <li><a href="index.html">Main</a></li>
             <li><a href="history.html">History</a></li>
@@ -168,34 +175,45 @@
             <li><a href="people.html">People</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
-        </div>
-        <div class="contact">
+        </nav>
+        <nav class="contact" aria-label="Social and contact">
           <ul>
             <li>
-              <a href="">
-                <img src="images/mail.svg">
+              <a href="#">
+                <img src="images/mail.svg"
+                  alt="e-mail"
+                  aria-label="e-mail author"
+                  >
               </a>
             </li>
             <li>
-              <a href="">
-                <img src="images/github.svg">
+              <a href="#">
+                <img src="images/github.svg"
+                  alt="github"
+                  aria-label="author's github"
+                >
               </a>
             </li>
             <li>
-              <a href="">
-                <img src="images/instagram.svg">
+              <a href="#">
+                <img src="images/instagram.svg"
+                  alt="instagram"
+                  aria-label="author's instagram"
+                >
               </a>
             </li>
             <li>
-              <a href="">
-                <img src="images/linkedin.svg">
+              <a href="#">
+                <img src="images/linkedin.svg"
+                  alt="linkedin"
+                  aria-label="author's linkedin"
+                >
               </a>
             </li>
           </ul>
-        </div>
+        </nav>
         <p class="copy">&copy; 2026 Maja Karpinska</p>
       </div>
-
     </footer>
   </div>
   

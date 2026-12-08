@@ -11,21 +11,19 @@ body {
   align-items: center;
 }
 
-nav {
+#nav {
   display: flex;
   height: 36px;
   height: var(--navHeight);
   justify-content: flex-start;
   left: 0;
   position: fixed;
-  transition: backdrop-filter 0.3s;
   width: 100%;
   z-index: 2;
 
   &.opened {
-      backdrop-filter: blur(10px);
       height: 236px;
-
+      backdrop-filter: blur(10px);
     }
 
   #menu-btn-wrapper {
@@ -77,7 +75,6 @@ nav {
       }
     }
   }
-
 
   #nav-list {
     align-items: center;

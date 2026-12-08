@@ -6,6 +6,12 @@ const nav = document.getElementById("nav");
 
 menuBtn.addEventListener("click", () => {
   menuBtn.classList.toggle("opened");
+  menuBtn.ariaLabel === "Open menu"
+    ? menuBtn.setAttribute('aria-label', 'Close menu')
+    : menuBtn.setAttribute('aria-label', 'Open menu')
+  menuBtn.ariaExpanded === "false"
+    ? menuBtn.setAttribute('aria-expanded', 'true')
+    : menuBtn.setAttribute('aria-expanded', 'false');
   menuBtnWrapper.classList.toggle("opened");
   nav.classList.toggle("opened");
   navList.classList.toggle("visible");
