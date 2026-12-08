@@ -19,7 +19,7 @@ body {
   max-width: 750px;
   padding: 40px 20px 60px;
   margin: 0 auto;
-
+;
   @media (min-width: 450px) {
     padding: 40px 40px 60px;
   }
@@ -92,7 +92,7 @@ body {
     @media screen and (min-width: 1024px) {
       max-height: none;
       height: auto;
-      width: 300px;
+      width: 350px;
       margin-bottom: 0;
     }
   }
@@ -100,6 +100,55 @@ body {
   .bio {
     @media screen and (min-width: 1024px) {
       margin-left: 40px;
+    }
+  }
+}
+
+form {
+  color: var(--dark);
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    border: none;
+    background-color: transparent;
+    border-radius: 10px;
+    box-shadow: 4px 4px 6px var(--dark);
+    border-top: 2px solid var(--lighter);
+    border-left: 2px solid var(--lighter);
+    margin-bottom: 30px;
+  }
+
+  label, p {
+    font-weight: bold;
+  }
+
+  .radio {
+    &:last-of-type {
+      margin-bottom: 30px;
+    }
+    label {
+      font-weight: normal;
+    }
+  }
+
+  .submit-btn {
+    background: radial-gradient(circle,rgba(4, 35, 157, 1) 1%, rgba(190, 164, 140, 1) 93%);
+    border-radius: 20px;
+    border: none;
+    color: var(--light);
+    font-weight: bold;
+    padding: 10px 0;
+    cursor: pointer;
+    box-shadow: 4px 4px 6px var(--dark);
+    transition: all 0.2s ease-in;
+
+    &:hover {
+      box-shadow: 5px 5px 6px var(--dark);
+      transform: scale(1.02)
     }
   }
 }

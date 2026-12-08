@@ -36,7 +36,43 @@
   
     <section>
       <div class="section-container">
-        contact
+        <h1 class="subpage-title">Contact</h1>
+        <p class="paragraph">
+          Leave me a message!
+        </p>
+        <form>
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name">
+
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="6"></textarea>
+
+          <p class="radio-question">Your favorite designer mentioned on this page:</p>
+          <div class="radio">
+            <input type="radio" id="alvar" name="designer" value="alvar">
+            <label for="alvar">Alvar Aalto</label>
+          </div>
+          <div class="radio">
+            <input type="radio" id="aino" name="designer" value="aino">
+            <label for="aino">Aino Aalto</label>
+          </div>
+          <div class="radio">
+            <input type="radio" id="wirkkala" name="designer" value="wirkkala">
+            <label for="wirkkala">Tapio Wirkkala</label>
+          </div>
+          <div class="radio">
+            <input type="radio" id="franck" name="designer" value="franck">
+            <label for="franck">Kaj Franck</label>
+          </div>
+          <div class="radio">
+            <input type="radio" id="kukkapuro" name="designer" value="kukkapuro">
+            <label for="kukkapuro">Yrjö Kukkapuro</label>
+          </div>
+
+          <label for="email">Your e-mail:</label>
+          <input type="email" id="email" name="email">
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
       </div>
     </section>
 
