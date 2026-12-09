@@ -410,6 +410,7 @@ section {
   display: flex;
   gap: 20px;
   overflow-x: auto;
+    /* it's marked by validator as unknown property, but it's just new - i decided to leave it, because it works no problem with modern browsers */
   scroll-marker-group: after;
   scroll-snap-type: x mandatory;
   anchor-name: --carousel;
@@ -432,6 +433,7 @@ section {
     display: none;
   }
 
+  /* it's marked by validator as unknown property, but it's just new - i decided to leave it, because it works no problem with modern browsers */
   &::scroll-marker-group {
     display: flex;
     gap: 10px;
@@ -520,8 +522,8 @@ section {
   scroll-snap-align: center;
   scroll-snap-stop: always;
   animation: card-in 600ms ease-out backwards;
-  animation-delay: calc(sibling-index() * 80ms);
 
+  /* it's marked by validator as unknown pseudoelement, but it's just new - i decided to leave it, because it works no problem with modern browsers */
   &::scroll-marker {
     content: '';
     width: 10px;
@@ -534,6 +536,7 @@ section {
   }
 }
 
+/* it's marked by validator as unknown pseudoelement, but it's just new - i decided to leave it, because it works no problem with modern browsers */
 /* had to extract from nested rule to make it work */
 .card::scroll-marker:target-current {
   opacity: 1;

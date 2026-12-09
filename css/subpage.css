@@ -19,7 +19,7 @@ body {
   max-width: 750px;
   padding: 40px 20px 60px;
   margin: 0 auto;
-;
+
   @media (min-width: 450px) {
     padding: 40px 40px 60px;
   }
@@ -153,6 +153,41 @@ form {
   }
 }
 
+
+@keyframes rotate {
+  from {transform: rotate(0deg);}
+  to {transform: rotate(360deg);}
+}
+
+@keyframes pulse {
+  0% {transform: scale(1);}
+  20% {transform: scale(1.1);}
+  50% {transform: scale(0.9);}
+  75% {transform: scale(1.2);}
+  100% {transform: scale(1);}
+}
+
+.animations {
+  width: 100%;
+  padding: 0 20px;
+
+  .rotate {
+    max-height: 300px;
+    transform: rotate(0deg);
+    animation-name: rotate;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+  }
+
+  .pulse {
+    max-height: 300px;
+    transform: scale(1);
+    animation-name: pulse;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+  }
+}
+
 #nav {
   display: flex;
   height: 36px;
@@ -182,6 +217,7 @@ form {
     display: none;
     color: var(--accent2);
     font-size: 28px;
+    font-family: "Monoton", sans-serif;
 
     @media screen and (min-width: 1024px) {
       display: block;
@@ -332,4 +368,3 @@ footer {
   }
 }
 }
-
