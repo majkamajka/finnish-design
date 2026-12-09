@@ -131,6 +131,10 @@ section {
   }
 }
 
+.main-heading {
+  display: none;
+}
+
 .hero {
   overflow-x: clip;
   padding: 36px 20px 20px;
